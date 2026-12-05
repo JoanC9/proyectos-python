@@ -1,5 +1,13 @@
 # Repositorio de proyectos en python
 
+## Clasificación de Viabilidad de Transacciones Financieras
+
+Proyecto de Machine Learning que utiliza un Árbol de Decisión (Decision Tree) para clasificar la viabilidad de transacciones financieras a partir de características como el monto, horario, tipo de transacción y riesgo de la IP. Desarrollado con Python, Pandas, NumPy y Scikit-learn, incluye análisis exploratorio y visualización de datos.
+
+Se evaluó el rendimiento del modelo mediante métricas de clasificación y matriz de confusión, alcanzando una precisión global del 83,46 % sobre los datos de prueba. También se analizaron la profundidad del árbol y la importancia de las variables.
+
+Demostración: https://youtu.be/sv1cdQexrlw?si=__ZHGUj2xuh5oHU7
+
 ## Web disañada con Django
 Es un proyecto bien estructurado donde se evidencia el gran poder que tiene Django y mi habilidad para trabajar con ese framework. Se usaron algunas librerías para el envío de email con lo que es send_mail. También se usó el archivo forms.py para la creación de formularios. Me sería imposible explicarles todo el proyecto a detalle y es por eso que les dejo un enlace de un video de YouTube. Serán menos de 4 minutos donde podrán evidenciar la facilidad con la que explico el proyecto y lo podrán entender.
 
